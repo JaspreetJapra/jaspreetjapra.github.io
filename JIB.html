@@ -1,0 +1,177 @@
+<!DOCTYPE HTML>
+<!--
+	Escape Velocity by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+
+<head>
+	<title>Mechanical & Automated Jack In The Box</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+
+<body class="no-sidebar is-preload">
+	<div id="page-wrapper">
+
+		<!-- Header -->
+		<section id="header" class="wrapper">
+
+			<!-- Logo -->
+			<div id="logo">
+				<h1><a href="index.html">Mechanical & Automated Jack In The Box</a></h1>
+				<p>Personal Portfolio Project</p>
+			</div>
+
+			<!-- Nav -->
+			<nav id="nav">
+				<ul>
+					<li class="current"><a href="index.html">Projects</a></li>
+
+					<!--<li><a href="certifications.html">Certifications</a></li>-->
+					
+					<!--<li><a href="no-sidebar.html">No Sidebar</a></li>-->
+				</ul>
+			</nav>
+
+		</section>
+
+		<!-- Main -->
+		<div id="main" class="wrapper style2">
+			<div class="title">About</div>
+			<div class="container">
+
+				<!-- Content -->
+				<div id="content">					<article class="box post">
+						<header class="style1">
+							<h3>3/25/2026 Update: <em>The new design works, however I've come across an issue with the motor winding
+								up the pulley. Initially, I introduced a one way bearing to allow for the motor to compress the spring
+								in one direction--and upon release, the pulley would unwind (rotate opposite direction) but leave the motor
+								locked in place. The purpose of this was to prevent motor backdrive which slows down the spring release time and 
+								can damage the motor. However, the one way bearing does not work like that. Instead the bearing locks the entire 
+								pulley from rotating in the "unwinding" direction. So in essence, the current setup can only compress the spring.
+								It will not release the spring. From my research, the only way to fix this is by introducing a clutch, which 
+								significantly complicates things. If anyone happens to be reading this, please feel free to email me of any
+								solutions or ideas. My email is: jaspreetjapra19@gmail.com 
+								</em></h3>
+							<h4>12/26/2025 Update: <em>Guide rod buckled and snapped under stress tests. To mitigate
+									this faliure, the rod will be 3d printed again with a higher wall count (
+									Most of the forces are transmitted through the walls instead of infill
+									)
+								</em></h4>
+							<h4>12/15/2025 Update: <em>Mechanical system is being redefined to include a guide
+									rod through the springs center to prevent buckling (previously unanticipated)
+								</em></h4>
+							<h4>11/14/2025 Update: <em>Calculations being done via matlab to choose the appropriate
+									spring with its compression
+									distance and spring rate value. The target theoretical time for the jack to pop out
+									of the
+									lid is 0.1-0.4 seconds.</em></h4>
+							<div class="row aln-center">
+								<img src="images/JIB_Images/GuideRodBeingPrinted.JPG" alt="hi" width=35% height=35%>
+								<img src="images/JIB_Images/GuideRodSpring.JPG" alt="hi" width=35% height=35%>
+								<img src="images/JIB_Images/pulley.png" alt="hi" width=35% height=35%>
+
+							</div>
+							<p>
+
+							</p>
+						</header>
+						<!--<a href="#" class="image featured">
+										<img src="images/pic01.jpg" alt="" />
+									</a>-->
+						<h2>Overview</h2>
+						<p>The Jack in the Box is a project with intent of jump scaring people during the Haloween / Spooky season. 
+							In this project I have used university learnings and self-taught concepts to design the mechanisms and 
+							programs.
+						</p>
+
+						<h2>System</h2>
+						<h4>Draft Simple Concept Idea</h4>
+						<img src="images/JIB_Images/ConceptDraft.jpg" alt="" width=35% height=35% />
+						<p>A flat platform is placed on top of the spring. Cables are connected to the platform and
+							wrapped around a bearing before being connected to a motor. When the motor receives power,
+							the cables will wrap around the bearing to ultimately compress the spring. When a motion
+							detector sensor goes off, the motors power will cut out and cause the bearing and string to
+							spin loose due to the spring force.</p>
+
+
+						<h4>Mechanical CAD Model (Siemens NX)</h4>
+						<div class="row aln-center">
+							<div class="col-4 col-12-medium">
+								<section class="highlight">
+									<a class="image featured"><img src="images/JIB_Images/Mechanical_CAD_Model.png"
+											alt="" /></a>
+									<h3><a>Initial Draft</a></h3>
+									<p>Guide rod threads into the base. </p>
+
+								</section>
+							</div>
+
+							<div class="col-4 col-12-medium">
+								<section class="highlight">
+									<a class="image featured"><img src="images/JIB_Images/CAD_Model(Final).png"
+											alt="" /></a>
+									<h3><a>Draft 2</a></h3>
+									<p>Base legs + mounting bracket design incorporated. One side of each leg is at a
+										slight angle
+										to aide with unexpected horizontal movements (such as the inherent lateral
+										forces exterted
+										by the spring compression.)
+									</p>
+
+								</section>
+							</div>
+
+
+							<!-- <div class="col-4 col-12-medium">
+								<section class="highlight">
+									<a class="image featured"><img src="images/FLASHLIGHTVIDLOOPED.gif" alt="" /></a>
+									<h3><a>Solidworks Flashlight</a></h3>
+									<p>A flashlight developed from scratch with ribs for support.</p>
+									<ul class="actions">
+										
+									</ul>
+								</section>
+							</div> -->
+						</div>
+						
+						
+						
+						
+						<h4>Spring Selection</h4>
+						<p>Selection of a spring is done through writing a matlab program which calculates the 
+							popout velocity of the spring (a core component to the design). 
+						</p>
+						
+						<img src="images/JIB_Images/MATLAB CODE.png" alt="" width=70% height=70% />
+
+						<p>The program analyzed 15 different springs as shown below. Ultimately, spring #14 is chosen.</p>
+						<img src="images/JIB_Images/MATLAB CODE OUTPUT.png" alt="" width=70% height=70% />
+
+
+				</div>
+				</section>
+
+			</div>
+		</div>
+
+		<!-- Highlights -->
+
+
+
+	</div>
+
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.dropotron.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
